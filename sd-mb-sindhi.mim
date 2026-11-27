@@ -1,0 +1,132 @@
+;; M.B. Sindhi keyboard (MB Sindhi SK 2.0 layout) for m17n / IBus
+;; Layout developed by Abdul-Majid Bhurgri (www.bhurgri.com)
+;;
+;; Keys are read as US QWERTY positions.
+;; AltGr level is typed with Right Alt (m17n sees it as A-).
+;; For punctuation keys the key name is the character itself, e.g. (A-,) (A-/).
+;; Non-ASCII marks and two-character keys use decimal Unicode values
+;; (the U+ code is written in the comment next to each rule).
+
+(input-method sd mb-sindhi)
+(description "M.B. Sindhi (two-character keys)")
+(title "MB")
+
+(map
+ (trans
+
+  ;; ===== Number row =====
+  ("`" "’")              ;; U+2019
+  ("~" "‘")              ;; U+2018
+  ("@" 1648)             ;; U+0670
+  ("#" 1569 1616)        ;; U+0621 U+0650  (two characters)
+  ("$" 1569 1614)        ;; U+0621 U+064E  (two characters)
+  ("%" 1569 1615)        ;; U+0621 U+064F  (two characters)
+  ("^" 1569 1612)        ;; U+0621 U+064C  (two characters)
+  ("&" "۽")              ;; U+06FD
+  ("(" ")")
+  (")" "(")
+  ("-" "ڏ")              ;; U+068F
+  ("=" "ڌ")              ;; U+068C
+  ("+" "=")
+
+  ;; ===== Top row =====
+  ("q" "ق") ("Q" 1614)   ;; Q = U+064E
+  ("w" "ص") ("W" "ض")
+  ("e" "ي") ("E" 1616)   ;; E = U+0650
+  ("r" "ر") ("R" "ڙ")
+  ("t" "ت") ("T" "ٽ")
+  ("y" "ٿ") ("Y" "ث")
+  ("u" "ع") ("U" "غ")
+  ("i" "ڳ") ("I" "ہ")
+  ("o" "و") ("O" 1615)   ;; O = U+064F
+  ("p" "پ") ("P" "ڦ")
+  ("[" "ڇ") ("{" "ڃ")
+  ("]" "چ") ("}" "ڄ")
+
+  ;; ===== Home row =====
+  ("a" "ا") ("A" "آ")
+  ("s" "س") ("S" "ش")
+  ("d" "د") ("D" "ڊ")
+  ("f" "ف") ("F" "ڦ")
+  ("g" "گ") ("G" 1711 1607)   ;; U+06AF U+0647  (two characters)
+  ("h" "ھ") ("H" "ح")
+  ("j" "ج") ("J" 1580 1607)   ;; U+062C U+0647  (two characters)
+  ("k" "ڪ") ("K" 1761)        ;; K = U+06E1
+  ("l" "ل") ("L" ":")
+  (";" "ک") (":" "؛")
+  ("'" "ڱ") ("\"" 1600)       ;; " = U+0640
+  ("\\" "ڍ") ("|" "ٺ")
+
+  ;; ===== Bottom row =====
+  ("z" "ز") ("Z" "ذ")
+  ("x" "خ") ("X" 1617)        ;; X = U+0651
+  ("c" "ط") ("C" "ظ")
+  ("v" "ڀ") ("V" "ء")
+  ("b" "ب") ("B" "ٻ")
+  ("n" "ن") ("N" "ڻ")
+  ("m" "م") ("M" "۾")
+  ("," "،") ("<" "“")
+  (">" "”")
+  ("/" "ئ") ("?" "؟")
+
+  ;; ===== AltGr (Right Alt) level =====
+
+  ;; Number row
+  ((A-`) "`")
+  ((A-1) 1777)     ;; U+06F1
+  ((A-2) 1778)     ;; U+06F2
+  ((A-3) 1779)     ;; U+06F3
+  ((A-4) 1780)     ;; U+06F4
+  ((A-5) 1781)     ;; U+06F5
+  ((A-6) 1638)     ;; U+0666
+  ((A-7) 1783)     ;; U+06F7
+  ((A-8) 1784)     ;; U+06F8
+  ((A-9) 1785)     ;; U+06F9
+  ((A-0) 1776)     ;; U+06F0
+  ((A--) 1618)    ;; U+0652
+  ((A-=) 1748)    ;; U+06D4
+
+  ;; Top row
+  ((A-q) 1611)     ;; U+064B
+  ((A-w) 65018)    ;; U+FDFA
+  ((A-e) 1622)     ;; U+0656
+  ((A-r) 1554)     ;; U+0612
+  ((A-t) 1577)     ;; U+0629
+  ((A-y) 1552)     ;; U+0610
+  ((A-u) 1553)     ;; U+0611
+  ((A-i) 1555)     ;; U+0613
+  ((A-o) 1623)     ;; U+0657
+  ((A-p) 1612)     ;; U+064C
+  ((A-[) "]")
+  ((A-]) "[")
+
+  ;; Home row
+  ((A-a) 1609)     ;; U+0649
+  ((A-s) 1613)     ;; U+064D
+  ((A-d) "#")
+  ((A-f) "$")
+  ((A-g) "%")
+  ((A-h) 1607)     ;; U+0647
+  ((A-j) 8207 64)  ;; U+200F U+0040  (two characters)
+  ((A-k) "&")
+  ((A-l) "+")
+  ((A-\;) "-")
+  ((A-') 1619)    ;; U+0653
+  ((A-\\) "\\")
+
+  ;; Bottom row
+  ((A-z) "~")
+  ((A-x) 1642)     ;; U+066A
+  ((A-c) 8230)     ;; U+2026
+  ((A-v) 1572)     ;; U+0624
+  ((A-b) 65021)    ;; U+FDFD
+  ((A-n) 65010)    ;; U+FDF2
+  ((A-m) 65012)    ;; U+FDF4
+  ((A-,) ">")
+  ((A-.) "<")
+  ((A-/) "/")
+
+ ))
+
+(state
+ (init (trans)))
