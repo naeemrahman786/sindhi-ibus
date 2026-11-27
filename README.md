@@ -207,4 +207,4 @@ An XKB version of this layout (one character per key) is also possible. It canno
 - The **M.B. Sindhi** keyboard layout was developed by **Abdul-Majid Bhurgri** (www.bhurgri.com).
 - The key positions follow the **MB Sindhi SK 2.0** keyboard layout.
 - The **SLA Sindhi** layout is from the **Sindhi Language Authority (SLA)**, Pakistan (https://keyboard.sindhila.org/).
-- This IBus version was made by **Naeem Ur Rahman**.
+- This IBus version was made by **Naeem Ur Rahman Pechuho**.
