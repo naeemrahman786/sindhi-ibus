@@ -10,6 +10,21 @@ This keyboard works as an **IBus input method**. It is made for people who want 
 
 *These pictures are made from the layout files `sd-mb-sindhi.mim` and `sd-sla-sindhi.mim`.*
 
+## Now part of m17n-db
+
+Both keyboards are now part of **[m17n-db](https://savannah.nongnu.org/projects/m17n)**, the input method database used by Linux distributions. They were added in **m17n-db 1.8.20** (December 2026).
+
+- Pull request: https://github.com/mike-fabian/m17n-db/pull/30
+- Input method names: `sd-mb-sindhi` and `sd-sla-sindhi`
+
+This means that, once your Linux distribution ships m17n-db 1.8.20 or newer, you will find **M.B. Sindhi** and **SLA Sindhi** in IBus and Fcitx 5 **without installing anything from this repo**.
+
+If your distribution still has an older m17n-db, use the install steps below. You can check your version with:
+
+```bash
+apt policy m17n-db      # Ubuntu / Debian
+```
+
 ## Interactive guide
 
 Open `docs/index.html` in your web browser. It works offline, with no install.
@@ -32,7 +47,8 @@ IBus can type more than one character with one key. So this project uses IBus, a
 
 ## What you get
 
-- All MB Sindhi keys: normal, `Shift` and `Right Alt` (AltGr).
+- All keys: normal, `Shift` and `Right Alt` (AltGr). AltGr works both when Right Alt is set as AltGr (ISO_Level3_Shift) and when it acts as a normal Alt key.
+- Works with **IBus** (tested) and **Fcitx 5** (through fcitx5-m17n).
 - Keys that type two characters with one key press.
 - A short name and symbol in the input menu: **M.B. Sindhi** and **SLA Sindhi**, both with the symbol `snd`.
 - One script to install, update and remove everything.
@@ -192,8 +208,8 @@ This keyboard types Sindhi on every letter key. Keep **English (US)** in your In
 
 | File | What it is |
 |---|---|
-| `sd-mb-sindhi.mim` | M.B. Sindhi keyboard layout for IBus (m17n) |
-| `sd-sla-sindhi.mim` | SLA Sindhi keyboard layout for IBus (m17n) |
+| `sd-mb-sindhi.mim` | M.B. Sindhi keyboard layout (m17n), same as in m17n-db |
+| `sd-sla-sindhi.mim` | SLA Sindhi keyboard layout (m17n), same as in m17n-db |
 | `sindhi-ibus.sh` | Script to install, update, check and remove |
 | `docs/index.html` | Interactive guide (open it in a browser) |
 | `images/` | Pictures used in this README |
@@ -202,9 +218,16 @@ This keyboard types Sindhi on every letter key. Keep **English (US)** in your In
 
 An XKB version of this layout (one character per key) is also possible. It cannot type the two-character keys, so the IBus version is the full one.
 
+- **m17n-db:** both `.mim` files were added upstream in m17n-db 1.8.20 ([pull request #30](https://github.com/mike-fabian/m17n-db/pull/30)).
+
 ## Credits
 
 - The **M.B. Sindhi** keyboard layout was developed by **Abdul-Majid Bhurgri** (www.bhurgri.com).
 - The key positions follow the **MB Sindhi SK 2.0** keyboard layout.
 - The **SLA Sindhi** layout is from the **Sindhi Language Authority (SLA)**, Pakistan (https://keyboard.sindhila.org/).
 - This IBus version was made by **Naeem Ur Rahman Pechuho**.
+- Thanks to **Mike Fabian**, maintainer of m17n-db, for reviewing and adding the keyboards to m17n-db.
+
+## License
+
+The two `.mim` files are under the **GNU LGPL 2.1 or later**, the same as m17n-db. The rest of this repo (script, guide, pictures) is under the MIT license.
